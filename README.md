@@ -116,18 +116,6 @@ Movie-Sales-Analysis-Dashboard/
 
 ---
 
-# 📸 Dashboard Preview
-
-(Add dashboard screenshot here)
-
-Example:
-
-```md
-![Dashboard Preview](dashboard_screenshot.png)
-```
-
----
-
 # 🚀 Learning Outcomes
 
 This project helped improve my skills in:
@@ -203,6 +191,6 @@ This project was completed as part of my learning journey at **Innomatics Resear
 
 # 👨‍💻 Author
 
-Vinjamuri Pavan Mallesh
+HEMANTH ANNAMNEEDI
 
 Feel free to star ⭐ the repository and connect with me on LinkedIn.
